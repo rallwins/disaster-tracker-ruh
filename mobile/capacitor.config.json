@@ -1,0 +1,8 @@
+{
+  "appId": "edu.decoriyans.app",
+  "appName": "DisasterWatch",
+  "webDir": "www",
+  "plugins": {
+    "FirebaseMessaging": { "presentationOptions": ["alert", "sound", "badge"] }
+  }
+}
