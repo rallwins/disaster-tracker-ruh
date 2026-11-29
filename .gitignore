@@ -1,0 +1,8 @@
+node_modules/
+mobile/www/
+server/data/
+.env
+# Firebase secrets/config: never commit
+*service-account*.json
+google-services.json
+GoogleService-Info.plist
